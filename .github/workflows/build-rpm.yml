@@ -15,7 +15,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        fedora: [43, 44, 45]   # adicione 45, etc. quando quiser
+        fedora: [44, 45, 46] 
     container:
       image: quay.io/fedora/fedora:${{ matrix.fedora }}
 
