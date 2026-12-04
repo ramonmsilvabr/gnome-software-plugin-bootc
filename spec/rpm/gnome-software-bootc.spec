@@ -1,6 +1,6 @@
 Name:           gnome-software-bootc
 Version:        0.1.7
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        GNOME Software plugin for bootc updates and system management
 
 License:        GPL-2.0-or-later
@@ -89,3 +89,5 @@ rm -f %{_libdir}/gnome-software/plugins-*/libgs_plugin_dnf5.so \
 - Fix spec
 * Sun Oct 2 2026 ramonmsilvabr - 0.1.7-1
 - Added removal of dnf, packagekit and dkms plugins 
+* Fri Dec 4 2026 ramonmsilvabr - 0.1.7-3
+- Removed Fedora 43 from builds
